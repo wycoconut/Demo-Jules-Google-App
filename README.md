@@ -14,6 +14,7 @@ My Initial prompt was :
 Make an app that helps me extract youtube transcription and write an article to post on a wordpress website.
 ```
 However, it chose to plan only the feature in the first part of my request only.
+Also it seems to create the app with Python by default (since I did not mention any tech stack).
 
 # Useful Reference
 
