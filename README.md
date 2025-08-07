@@ -13,8 +13,12 @@ My Initial prompt was :
 ```
 Make an app that helps me extract youtube transcription and write an article to post on a wordpress website.
 ```
-However, it chose to plan only the feature in the first part of my request only.
+However, it chose to plan only the feature in the first part of my request only.<br>
 Also it seems to create the app with Python by default (since I did not mention any tech stack).
+
+It took around 6 minutes for the code to be generated.
+
+Git Clone the Repo to my local Mac VSCode and run it.  Successful and working fine.
 
 # Useful Reference
 
