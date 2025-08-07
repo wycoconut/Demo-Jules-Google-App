@@ -10,9 +10,10 @@ This Repository was created using [Google Jules](https://jules.google/)
 
 My Initial prompt was :
 
+```
 Make an app that helps me extract youtube transcription and write an article to post on a wordpress website.
-
-However, it chose to plan only the first part of my request only.
+```
+However, it chose to plan only the feature in the first part of my request only.
 
 # Useful Reference
 
